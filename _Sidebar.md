@@ -7,14 +7,17 @@
 ### Gerenciamento de Projeto
 * [[Plano de Gestão]]
 * [[Cronograma]]
-* [[Especificação de Casos de Uso]]
+* [[Diagrama de Caso de Uso]]
+* [[Estórias de Usuário]]
 * [[Custos de Projeto]]
+* [[MEMES]]
 
 ### Desenvolvimento de Software
+* [[CANVAS]]
 * [[Documento de Visão]]
-* [[Projeto de Baixa Fidelidade]]
-* [[Projeto de Alta Fidelidade]]
-* [[Glossário do Projeto]]
+* [[Estrutura Analítica do Projeto]]
+* [[Protótipo de Baixa Fidelidade]]
+* [[Protótipo de Alta Fidelidade]]
 * [[Guia de Estilo]]
 
 ### Quadros
