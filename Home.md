@@ -1,3 +1,4 @@
+
 # Projeto Bottini™
 
 ## VENDER! VENDER! VENDER!    
@@ -14,4 +15,4 @@ SIM!
 Orkut?    
 Não... orkut acabou...     
 
-Use, abuse e se lambuse do novo, poderoso e magnifico Bottini™
+*Use, abuse e se lambuse do novo, poderoso e magnifico Bottini™*
