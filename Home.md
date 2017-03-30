@@ -10,8 +10,10 @@ EM QUALQUER LUGAR ONLINE (com chat)?
 SIM!     
 Facebook?    
 SIM!    
-Whatsapp?    
+Instagram?    
 SIM!    
+Whatsapp?
+Não, whatsapp não é rede social  ¯\_(ツ)_/¯ 
 Orkut?    
 Não... orkut acabou...     
 
