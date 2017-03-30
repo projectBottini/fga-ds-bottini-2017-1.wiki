@@ -13,7 +13,7 @@ Com o auxilio do Bottini™ você poderá criar uma loja em qualquer lugar onlin
 -Instagram?    
 -SIM!    
 -Whatsapp?     
--Não, whatsapp não é rede social  ¯\_(ツ)_/¯     
+-Não, whatsapp não é rede social  ¯\\_(ツ)_/¯     
 -Orkut?    
 -Não... orkut acabou...     
 
