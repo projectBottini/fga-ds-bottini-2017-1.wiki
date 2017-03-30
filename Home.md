@@ -12,7 +12,7 @@ Facebook?
 SIM!    
 Instagram?    
 SIM!    
-Whatsapp?
+Whatsapp?     
 Não, whatsapp não é rede social  ¯\_(ツ)_/¯ 
 Orkut?    
 Não... orkut acabou...     
