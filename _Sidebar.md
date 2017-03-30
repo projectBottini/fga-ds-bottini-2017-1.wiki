@@ -1,4 +1,5 @@
-![Bottini Project Logo](http://example.org)
+![Bottini Project Logo](http://i.imgur.com/l97xTcc.jpg)
+
 
 ## **Sobre**
 * [[Política de Repositório]]
