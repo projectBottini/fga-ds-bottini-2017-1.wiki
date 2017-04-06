@@ -22,7 +22,7 @@
 
 ### Quadros
 * [[Zenhub]]
-* [[Quadro de Conhecimentos]]
+* [Quadro de Conhecimentos](https://docs.google.com/spreadsheets/d/18AmhKorzG-DasFziyFhXJ9AH0Ks3dY3652WttepKgaw/edit#gid=0)
 
 ### Monitoramento das Sprints
 * [[Sprint 0]]
