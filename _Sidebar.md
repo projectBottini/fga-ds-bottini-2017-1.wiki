@@ -21,7 +21,7 @@
 * [[Guia de Estilo]]
 
 ### Quadros
-* [[Zenhub]]
+* [Zenhub](https://github.com/projectBottini/fga-ds-bottini-2017-1#boards?repos=86462938)
 * [Quadro de Conhecimentos](https://docs.google.com/spreadsheets/d/18AmhKorzG-DasFziyFhXJ9AH0Ks3dY3652WttepKgaw/edit#gid=0)
 
 ### Monitoramento das Sprints
