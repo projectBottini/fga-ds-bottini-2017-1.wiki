@@ -6,7 +6,7 @@
 
 ### Gerenciamento de Projeto
 * [[Plano de Gestão]]
-* [[Cronograma]]
+* [Cronograma](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0B3HO5D6-bQA7ZU9QM0ZzN1U4U2c#)
 * [[Diagrama de Caso de Uso]]
 * [[Estórias de Usuário]]
 * [[Custos de Projeto]]
