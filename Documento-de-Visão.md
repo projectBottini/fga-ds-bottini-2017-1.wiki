@@ -45,7 +45,7 @@ As histórias de usuário devem ser escritas pelo PO (Product Owner). A seguir s
 
 | Feature | Histórias de Usuário    
 |---|:---:|
-|Manter Usuário|Eu como usuário, desejo poder cadastrar um usuário na aplicação. 
-Eu como usuário, desejo poder editar o registro de um usuário na aplicação. 
-Eu como usuário, desejo poder excluir o registro de um usuário na aplicação. 
-Eu como usuário, desejo poder procurar um usuário a partir do nome.|
+|Manter Usuário|Eu como usuário, desejo poder cadastrar um usuário na aplicação;| 
+|Eu como usuário, desejo poder editar o registro de um usuário na aplicação;| 
+|Eu como usuário, desejo poder excluir o registro de um usuário na aplicação;| 
+|Eu como usuário, desejo poder procurar um usuário a partir do nome.|
