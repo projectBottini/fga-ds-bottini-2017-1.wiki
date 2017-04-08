@@ -1,0 +1,1 @@
+então não me conte os seus problemas
