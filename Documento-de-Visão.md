@@ -27,15 +27,15 @@
 * [3.6 Principais Necessidades dos Usuários ou das Partes Interessadas](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#36-principais-necessidades-dos-usu%C3%A1rios-ou-das-partes-interessadas)
 * [3.7 Alternativas à concorrência](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#37-alternativas-e-concorr%C3%AAncia)
 
-[4. Detalhamento da metodologia](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#2-detalhamento-da-metodologia)
-* [4.1 Metodologia escolhida](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#21-metodologia-escolhida)
-* [4.2 Motivo da escolha](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#22-motivo-da-escolha)
-* [4.3 Processo](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#23-processo)
-* [4.4 Papéis](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#24-pap%C3%A9is)
+[4. Detalhamento da metodologia](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#4-detalhamento-da-metodologia)
+* [4.1 Metodologia escolhida](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#41-metodologia-escolhida)
+* [4.2 Motivo da escolha](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#42-motivo-da-escolha)
+* [4.3 Processo](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#43-processo)
+* [4.4 Papéis](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#44-pap%C3%A9is)
 
-[5. Requisitos](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#3-requisitos)
-* [5.1 Requisitos funcionais](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#31-requisitos-funcionais)
-* [5.2 Requisitos não-funcionais](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#32-requisitos-n%C3%A3o-funcionais)
+[5. Requisitos](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#5-requisitos)
+* [5.1 Requisitos funcionais](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#51-requisitos-funcionais)
+* [5.2 Requisitos não-funcionais](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#52-requisitos-n%C3%A3o-funcionais)
 
 # 1. Introdução
 ## 1.1 Propósito
@@ -126,7 +126,7 @@ As histórias de usuário devem ser escritas pelo PO. A seguir será mostrado um
 |Excluir usuário|Eu como usuário, desejo poder excluir o registro de um usuário na aplicação;| 
 |Procurar usuário|Eu como usuário, desejo poder procurar um usuário a partir do nome.|
 
-## 2.4 Papéis
+## 4.4 Papéis
 O Scrum é a metodologia dentro do Framework SAFe voltado para a equipe de desenvolvimento. Esse método possui diversos papeis que se seguidos à risca levam a equipe de desenvolvimento ao sucesso na sprint. 
 
 Agora serão detalhados os papeis do Scrum para melhor desenvolver como será feito este projeto:
@@ -142,4 +142,4 @@ O PO junto com a equipe de desenvolvimento elaboram a parte escrita das históri
 ## 5.1 Requisitos funcionais
 
 
-## 3.2 Requisitos não-funcionais
+## 5.2 Requisitos não-funcionais
