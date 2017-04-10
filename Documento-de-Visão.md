@@ -2,30 +2,62 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-07/04/2017 | 1.0      | Detalhamento da Metodologia | Victor Hugo
+06/04/2017 | 0.1      | Criação do padrão do documento | Cauê Mateus
+07/04/2017 | 0.2      | Detalhamento da Metodologia | Victor Hugo
 
 # Sumário
+[1. Introdução](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#1-introdu%C3%A7%C3%A3o)
+* [1.1 Propósito](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#11-prop%C3%B3sito)
+* [1.2 Escopo](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#12-escopo)
+* [1.3 Visão Geral](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#13-vis%C3%A3o-geral)
 
-# 1. Detalhamento da Metodologia
+[2. Detalhamento da metodologia](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#2-detalhamento-da-metodologia)
+* [2.1 Metodologia escolhida](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#21-metodologia-escolhida)
+* [2.2 Motivo da escolha](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#22-motivo-da-escolha)
+* [2.3 Processo](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#23-processo)
+* [2.4 Papéis](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#24-pap%C3%A9is)
 
-## 1.1 Introdução
+[3. Requisitos](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#3-requisitos)
+* [3.1 Requisitos do produto](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#31-requisitos-do-produto)
+* [3.2 Requisitos de desempenho](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#32-requisitos-de-desempenho)
+* [3.3 Requisitos ambientais](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#33-requisitos-ambientais)
 
+# 1. Introdução
+## 1.1 Propósito
+
+
+## 1.2 Escopo
+
+
+## 1.3 Visão geral
+
+
+# 2. Detalhamento da Metodologia
+## 2.1 Metodologia escolhida
 Neste projeto a abordagem escolhida para o desenvolvimento foi a metodologia ágil. Essa metodologia utiliza os conceitos do Scrum, que foi desenvolvido para pequenas equipes e de um desenvolvimento rápido e interativo entre os membros.
 
-## 1.2 Motivo da Escolha Dessa Metodologia
+## 2.2 Motivo da escolha
+O projeto desta disciplina de tema aberto e que possui um prazo pequeno entre seus pontos de controle, a metodologia ágil é a mais adequada, pois esta preza que os artefatos propostos devam ser entregues em um tempo pequeno para que o cliente veja a evolução do projeto. Como este projeto não possui um cliente real, podemos escolher um membro do grupo que será o cliente e ele terá os papeis de cliente na metodologia ágil.
 
-O projeto desta disciplina de tema aberto e que possui um prazo pequeno entre seus pontos de controle, a metodologia ágil é a mais adequada, pois esta preza que os artefatos propostos devam ser entregues em um tempo pequeno para que o cliente veja a evolução do projeto. Como este projeto não possui um cliente real, podemos escolher um membro do grupo que será o cliente e ele terá os papeis de cliente na metodologia ágil. 
-
-## 1.3 Desenvolvimento
-
+## 2.3 Processo
 A metodologia ágil está incluída no Framework SAFe(Scale Agile Framework), que possui como um dos seus principais conceitos o de o menos documentação possível. Esse framework é baseado no modelo tradicional de projetos, o RUP (Rational UnifiedProcess), mas com a ideia de uma equipe quase que auto gerenciável e entregar somente o que agrega valor real para o cliente, pois na maioria dos casos o cliente não deseja receber a quantidade de documentos que é exigida no processo tradicional.
 
-Como a ideia no ágil é mostrar os artefatos de em um tempo menor, as entregas possuem um tempo inferior ao do processo tradicional. 
-
+Como a ideia no ágil é mostrar os artefatos de em um tempo menor, as entregas possuem um tempo inferior ao do processo tradicional.
+ 
 As entregas dos artefatos no Scrum são chamadas de Sprints. Uma sprint é uma entrega de uma pequena funcionalidade especificada para aquele período. Uma sprint normalmente possui um período de uma semana, podendo se extender até 4 semanas. 
 
-## 1.4 Papeis do Scrum
+No modelo tradicional, as separações das funcionalidades normalmente são mostradas no formato de casos de uso. O SAFe, os casos de uso são chamados de feature. Uma história de usuário é uma divisão em pequenas funcionalidades de uma feature, para que seja mais fácil a conclusão de uma feature ao fim de uma sprint. 
 
+As histórias de usuário devem ser escritas pelo PO (Product Owner). A seguir será mostrado um exemplo de como são divididas as histórias de usuário: 
+
+| Feature | Histórias de Usuário    
+|---|:---:|
+|Criar Usuário|Eu como usuário, desejo poder cadastrar um usuário na aplicação;| 
+|Editar usuário|Eu como usuário, desejo poder editar o registro de um usuário na aplicação;| 
+|Excluir usuário|Eu como usuário, desejo poder excluir o registro de um usuário na aplicação;| 
+|Procurar usuário|Eu como usuário, desejo poder procurar um usuário a partir do nome.|
+
+## 2.4 Papéis
 O Scrum é a metodologia dentro do Framework SAFe voltado para a equipe de desenvolvimento. Esse método possui diversos papeis que se seguidos à risca levam a equipe de desenvolvimento ao sucesso na sprint. 
 
 Agora serão detalhados os papeis do Scrum para melhor desenvolver como será feito este projeto:
@@ -37,15 +69,11 @@ O PO junto com a equipe de desenvolvimento elaboram a parte escrita das históri
 
 **Development Team (DT):** É responsável pela elaboração das histórias de usuário. Essa equipe também deve seguir os princípios e práticas do Scrum e desenvolver as histórias de usuário atendendo a todos os critérios de aceitação vindos do PO. 
 
-## 1.5 Histórias de Usuário
+# 3. Requisitos
+## 3.1 Requisitos do produto
 
-No modelo tradicional, as separações das funcionalidades normalmente são mostradas no formato de casos de uso. O SAFe, os casos de uso são chamados de feature. Uma história de usuário é uma divisão em pequenas funcionalidades de uma feature, para que seja mais fácil a conclusão de uma feature ao fim de uma sprint. 
 
-As histórias de usuário devem ser escritas pelo PO (Product Owner). A seguir será mostrado um exemplo de como são divididas as histórias de usuário: 
+## 3.2 Requisitos de desempenho
 
-| Feature | Histórias de Usuário    
-|---|:---:|
-|Manter Usuário|Eu como usuário, desejo poder cadastrar um usuário na aplicação;| 
-||Eu como usuário, desejo poder editar o registro de um usuário na aplicação;| 
-||Eu como usuário, desejo poder excluir o registro de um usuário na aplicação;| 
-||Eu como usuário, desejo poder procurar um usuário a partir do nome.|
+
+## 3.3 Requisitos ambientais
