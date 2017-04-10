@@ -10,7 +10,6 @@
 * [[Diagrama de Caso de Uso]]
 * [[Estórias de Usuário]]
 * [[Custos de Projeto]]
-* [[MEMES]]
 
 ### Desenvolvimento de Software
 * [[CANVAS]]
