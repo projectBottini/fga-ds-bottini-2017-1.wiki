@@ -18,9 +18,8 @@
 * [2.4 Papéis](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#24-pap%C3%A9is)
 
 [3. Requisitos](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#3-requisitos)
-* [3.1 Requisitos do produto](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#31-requisitos-do-produto)
-* [3.2 Requisitos de desempenho](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#32-requisitos-de-desempenho)
-* [3.3 Requisitos ambientais](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#33-requisitos-ambientais)
+* [3.1 Requisitos funcionais](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#31-requisitos-funcionais)
+* [3.2 Requisitos não-funcionais](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#32-requisitos-n%C3%A3o-funcionais)
 
 # 1. Introdução
 ## 1.1 Propósito
@@ -70,10 +69,7 @@ O PO junto com a equipe de desenvolvimento elaboram a parte escrita das históri
 **Development Team (DT):** É responsável pela elaboração das histórias de usuário. Essa equipe também deve seguir os princípios e práticas do Scrum e desenvolver as histórias de usuário atendendo a todos os critérios de aceitação vindos do PO. 
 
 # 3. Requisitos
-## 3.1 Requisitos do produto
+## 3.1 Requisitos funcionais
 
 
-## 3.2 Requisitos de desempenho
-
-
-## 3.3 Requisitos ambientais
+## 3.2 Requisitos não-funcionais
