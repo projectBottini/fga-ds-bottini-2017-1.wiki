@@ -12,7 +12,7 @@
 * [[Custos de Projeto]]
 
 ### Desenvolvimento de Software
-* [[CANVAS]]
+* [[Product Model Canvas]]
 * [[Documento de Visão]]
 * [[Estrutura Analítica do Projeto]]
 * [[Protótipo de Baixa Fidelidade]]
