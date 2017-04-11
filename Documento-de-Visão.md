@@ -140,6 +140,51 @@ O PO junto com a equipe de desenvolvimento elaboram a parte escrita das históri
 
 # 5. Requisitos
 ## 5.1 Requisitos funcionais
+**RF. 1: Mostra opções**  
+Descrição: Os usuários poderão ver as opções de produtos do estabelecimento.
+Entrada: Opção desejada para ver mais sobre algum produto.
+Processo: Sistema reconhece a opção e mostra o produto desejado para o cliente.
+Saída: Opção selecionada é mostrada para o usuário.
 
+**RF. 2: Mostra produtos** 
+Descrição: Os usuários poderão ver a descrição do produto.
+Entrada: Opção para visualizar o preço do produto ou comprar o produto.
+Processo: Sistema reconhece a opção e mostra o preço do produto ou adiciona ele na lista de compra.
+Saída: Caso opção de preço seja selecionada é mostrado o preço, caso a opção de adicionar a lista de compra for selecionada é mostrado uma mensagem que o produto foi adicionada a lista de compra.
+ 
+**RF. 3: Mostra preços**  
+Descrição: Os usuários poderão ver o preço do produto.
+Entrada: Opção para comprar o produto.
+Processo: Sistema reconhece a opção e adiciona o produto na lista de compra.
+Saída: É mostrado uma mensagem que o produto foi adicionada a lista de compra.
+
+**RF. 4: Venda de produto**  
+Descrição: Os usuários poderão finalizar suas compras e escolherem tipo de pagamento, caso pagamento seja em dinheiro indicar qual nota será paga.
+Entrada: Opção para finalizar compra e indicar tipo de pagamento.
+Processo: Sistema reconhece opção e finaliza a compra pedindo tipo de pagamento, enviando pedido de compra para o estabelecimento.
+Saída: É mostrada uma mensagem que a compra foi finalizada com sucesso e deixa uma estimativa de tempo de chegada do produto na casa da pessoa.
 
 ## 5.2 Requisitos não-funcionais
+**RNF. 1: Facilidade de uso**  
+Usuários deveram aprender a mexer com o sistema nas primeiras interações com ele.
+
+**RNF. 2: Eficiência**  
+O sistema deverá processar quantas requisições o cliente quiser durante a interação.
+
+**RNF. 3: Confiabilidade**  
+O sistema deverá ficar disponível 7/24.
+
+**RNF. 4: Portabilidade**  
+O sistema será executado somente no messenger.
+
+**RNF. 5: Implementação**  
+O sistema deverá ser desenvolviddo na Api.ai e no Node.js com linguagem javascript.
+
+**RNF. 6: Padrão**  
+O sistema será desenvolvido orientado a objeto.
+
+**RNF. 7: Interoperabilidade**  
+O sistema deverá se comunicar com o SQL Server.
+
+**RNF. 8: Ético**  
+O sistema não apresentará ao usuário quaisquer dado de cunho privativo.
