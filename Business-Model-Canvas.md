@@ -2,7 +2,7 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 :---:|:---:|:---:|:---:|
-10/04/2017 | 1.0     | Produção do CANVAS e descrição do documento | Matheus Figueiredo|
+10/04/2017 | 0.1     | Produção do CANVAS e descrição do documento | Matheus Figueiredo|
 
 
 # Descrição do Documento
