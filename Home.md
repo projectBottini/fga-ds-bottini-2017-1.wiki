@@ -37,7 +37,7 @@ Caso ainda tenha alguma dúvida, nos procure!
 Desenvolvedor|Github|Email
 ----------------------- | ---------------------|----------
 Cauê Mateus|[@caue96](https://github.com/caue96)|cauemateus@gmail.com
-Felipe Agustini|[@fealps](https://github.com/fealps)|fealps@gmail.com
+Felipe Agustini|[@fealps](https://github.com/fealps)|felipeb.agustini@gmail.com
 Luiz Guilherme|[@luizguilherme5](https://github.com/luizguilherme5)|do.guilherme@hotmail.com
 Matheus Figueiredo|[@matheusss03](https://github.com/matheusss03)|ultra10vascaino@gmail.com
 Victor Hugo|[@mrvictor42](https://github.com/mrvictor42)|mrvictor@gmail.com
