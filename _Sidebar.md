@@ -12,7 +12,7 @@
 * [[Custos de Projeto]]
 
 ### Desenvolvimento de Software
-* [[Product Model Canvas]]
+* [Business Model Canvas](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Business-Model-Canvas)
 * [[Documento de Visão]]
 * [[Estrutura Analítica do Projeto]]
 * [[Protótipo de Baixa Fidelidade]]
