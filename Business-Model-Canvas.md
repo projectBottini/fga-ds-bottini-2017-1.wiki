@@ -15,3 +15,5 @@
 
 # CANVAS
 
+![CANVAS](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/CanvasBottini.png)
+[Clique aqui para visualizar a imagem aumentada](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/CanvasBottini.png)
