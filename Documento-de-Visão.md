@@ -180,7 +180,7 @@ O sistema deverá ficar disponível 7/24.
 O sistema deverá executar no Google Chrome e no Firefox.
 
 **RNF. 5: Implementação**  
-O sistema deverá ser desenvolviddo no framework Meteor com linguagem javascript.
+O sistema deverá ser desenvolvido no framework Meteor com linguagem javascript.
 
 **RNF. 6: Padrão**  
 O sistema será desenvolvido orientado a objeto.
