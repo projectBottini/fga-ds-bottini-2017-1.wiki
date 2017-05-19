@@ -6,6 +6,7 @@
 07/04/2017 | 0.2      | Detalhamento da Metodologia | Victor Hugo
 10/04/2017 | 0.3      | Descrição do Projeto e definição de escopo | Luiz Guilherme
 11/04/2017 | 0.4      | Requisitos | Cauê Mateus
+19/05/2017 | 0.5      | Adaptação da mudança de escopo | Cauê Mateus
 
 # Sumário
 [1. Introdução](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#1-introdu%C3%A7%C3%A3o)
@@ -14,7 +15,7 @@
 * [1.3 Visão Geral](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#13-vis%C3%A3o-geral)
 * [1.4 Definições e Abreviações](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#14-defini%C3%A7%C3%B5es-e-abrevia%C3%A7%C3%B5es)
 
-[2. Posicionamento]()
+[2. Posicionamento](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/_edit#2-posicionamento)
 * [2.1 Oportunidade de Negócios](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#21-oportunidade-de-neg%C3%B3cios)
 * [2.2 Instrução do Problema](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#22-instru%C3%A7%C3%A3o-do-problema)
 * [2.3 Instrução de Posição do Produto](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#23-instru%C3%A7%C3%A3o-de-posi%C3%A7%C3%A3o-do-produto)
@@ -40,7 +41,7 @@
 
 # 1. Introdução
 ## 1.1 Propósito
-Este documento tem como objetivo concretizar as ideias necessárias para estruturação e utilização de um chatbot de vendas para Facebook Messenger, utilizando uma API de processamento de linguagem natural com inteligência artificial e NodeJS, um ambiente de gerenciamento de JavaScript.
+Este documento tem como objetivo concretizar as ideias necessárias para estruturação e utilização de um site de vendas de chatbots, utilizando no site o framework Meteor para backend e frontend com JavaScript e MongoDB como banco de dados e para o chatbot exemplo utilizando uma API de processamento de linguagem natural com inteligência artificial e NodeJS, um ambiente de gerenciamento de JavaScript.
 
 ## 1.2 Escopo
 Os aspectos tratados nesse artefato são aqueles importantes e necessários para que um desenvolvedor entenda da concepção do projeto até sua implantação no mercado, porém não serão tratados aspectos técnicos, como arquitetura de servidores, tecnologias utilizadas e códigos-fonte utilizados.       
@@ -50,7 +51,7 @@ Project Bottini é uma aplicação criada e idealizada na Universidade de Brasí
 
 É um projeto de código aberto, que busca aplicar e ampliar, dentro de um ambiente de desenvolvimento, a metodologia no processo de desenvolvimento de software e as boas práticas de desenvolvimento atuais, utilizando conceitos vistos no Rational Unified Process, na metodologia Agile e na programação extrema, o XP.
 
-A criação do Project Bottini, e sua aplicação no Facebook Messenger, não concorre em um mesmo mercado que outros chatbots, pois o mesmo não tenta rivalizar com grandes e-Commerces, mas sim auxiliar o micro empresário e seus clientes. Inicialmente, a aplicação será disponibilizada apenas em Português Brasileiro, com distruibuição livre e internacional.
+A criação do Project Bottini,  não concorre em um mesmo mercado que outros sites de vendas de chatbots, pois o mesmo não tenta rivalizar com grandes e-Commerces, mas sim auxiliar o micro empresário e seus clientes. Inicialmente, a aplicação será disponibilizada apenas em Português Brasileiro, com distruibuição livre e internacional.
 
 O documento está organizado de acordo com a metodologia RUP, o Rational Unified Process, definindo o problema a ser resolvido, os requisitos do software, o momento do mercado no qual o projeto se encaixa, a utilização da aplicação desejada e os usuários, levantamentos sobre metodologia de desenvolvimento do software e os processos utilizados.
 
@@ -68,13 +69,13 @@ Abreviações:
 ## 2.1 Oportunidade de Negócios
 Project Bottini é um projeto que busca contribuir para o mercado tecnológico de vendas e encomendas digitais de pequenos empresários com uma aplicação de conversa automatizada com processamento de linguagem natural. Além disso, permitindo o alavancamento de conhecimento de desenvolvedores que desejam ampliar seus conhecimentos e se introduzir ao desenvolvimento de inteligência artificial.
  
-A aplicação para Facebook Messenger, desenvolvida nas disciplina de Desenvolvimento de Software, vem almeja lucrar inicialmente com essa ideia, mas sim devolver para a sociedade o investimento realizado nos alunos da Universidade de Brasília, no curso de Engenharia de Software.
+A aplicação web, desenvolvida nas disciplina de Desenvolvimento de Software, vem almeja lucrar inicialmente com essa ideia, mas sim devolver para a sociedade o investimento realizado nos alunos da Universidade de Brasília, no curso de Engenharia de Software.
 
 ## 2.2 Instrução do Problema
 O problema à ser enfrentado é a falta de tecnologia para gerenciamento de pequenas vendas e a falta de incentivo ao comércio local. O impacto dessa centralização do comércio eletrônico em grandes aglomerados é o detrimento dos pequenos comércios, a geração de preços altos e a falta de competitividade. 
 
 ## 2.3 Instrução de Posição do Produto
-O Bottini, o chatbot à ser criado, existirá como ferramenta de aproximação, focada em diminuir as disparidades entre diferentes tipos de comércio e permitirá de forma simples compras, pedidos e encomendas.
+O site de vendas de chatbots, existirá como ferramenta de venda de diversos chatbots, focada em diminuir as disparidades entre diferentes tipos de comércio e permitirá de forma simples compras, pedidos e encomendas.
 
 # 3. Descrições das Partes Interessadas e dos Usuários  
 ## 3.1 Demografia dos Mercados
@@ -176,16 +177,16 @@ O sistema deverá processar quantas requisições o cliente quiser durante a int
 O sistema deverá ficar disponível 7/24.
 
 **RNF. 4: Portabilidade**  
-O sistema será executado somente no messenger.
+O sistema deverá executar no Google Chrome e no Firefox.
 
 **RNF. 5: Implementação**  
-O sistema deverá ser desenvolviddo na Api.ai e no Node.js com linguagem javascript.
+O sistema deverá ser desenvolviddo no framework Meteor com linguagem javascript.
 
 **RNF. 6: Padrão**  
 O sistema será desenvolvido orientado a objeto.
 
 **RNF. 7: Interoperabilidade**  
-O sistema deverá se comunicar com o SQL Server.
+O sistema deverá se comunicar com o MongoDB.
 
 **RNF. 8: Ético**  
 O sistema não apresentará ao usuário quaisquer dado de cunho privativo.
