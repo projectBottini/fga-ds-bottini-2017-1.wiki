@@ -5,6 +5,7 @@
 06/04/2017 | 0.1      | Criação do padrão do documento | Cauê Mateus
 07/04/2017 | 0.2      | Detalhamento da Metodologia | Victor Hugo
 10/04/2017 | 0.3      | Descrição do Projeto e definição de escopo | Luiz Guilherme
+11/04/2017 | 0.4      | Requisitos | Cauê Mateus
 
 # Sumário
 [1. Introdução](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#1-introdu%C3%A7%C3%A3o)
