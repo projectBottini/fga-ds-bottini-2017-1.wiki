@@ -8,7 +8,7 @@
 * [[Plano de Gestão]]
 * [Cronograma](https://drive.google.com/file/d/0B3HO5D6-bQA7ZU9QM0ZzN1U4U2c/view?usp=sharing)
 * [[Diagrama de Caso de Uso]]
-* [[Estórias de Usuário]]
+* [[Backlog do Produto]]
 * [[Custos de Projeto]]
 
 ### Desenvolvimento de Software
