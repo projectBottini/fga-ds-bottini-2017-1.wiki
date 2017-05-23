@@ -8,4 +8,4 @@
 
 <p align = "justify"> O quadro de conhecimentos da <i>Sprint</i> 2 pode ser visto logo abaixo : </p> 
 
-![Quadro de Conhecimentos Sprint 0](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/sprint1.png)
+![Quadro de Conhecimentos Sprint 2](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/sprint2.png)

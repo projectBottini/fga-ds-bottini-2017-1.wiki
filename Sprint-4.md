@@ -21,6 +21,6 @@
 
 <p align = "justify"> O quadro de conhecimentos da <i>Sprint</i> 4 pode ser visto logo abaixo : </p> 
 
-![Quadro de Conhecimentos Sprint 0](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/sprint1.png)
+![Quadro de Conhecimentos Sprint 4](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/sprint4.png)
 
 ## Pareamento
