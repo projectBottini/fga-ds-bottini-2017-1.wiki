@@ -1,7 +1,7 @@
-* [Custos do Projeto]()
-   * [Recursos Humanos]()
-   * [Equipamentos e Serviços]()
-   * [Custo Total]()
+* [Custos do Projeto](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Custos-de-Projeto#custos-do-projeto)
+   * [Recursos Humanos](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Custos-de-Projeto#recursos-humanos)
+   * [Equipamentos e Serviços](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Custos-de-Projeto#equipamentos-e-servi%C3%A7os)
+   * [Custo Total](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Custos-de-Projeto#custo-total)
 
 ***
 
