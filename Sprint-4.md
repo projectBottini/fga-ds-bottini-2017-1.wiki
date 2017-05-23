@@ -24,3 +24,5 @@
 ![Quadro de Conhecimentos Sprint 4](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/sprint4.png)
 
 ## Pareamento
+
+![Quadro de Pareamentos Sprint 4](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/duplasS4.png)

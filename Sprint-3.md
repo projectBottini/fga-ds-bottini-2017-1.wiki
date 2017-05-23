@@ -24,3 +24,5 @@
 ![Quadro de Conhecimentos Sprint 3](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/sprint3.png)
 
 ## Pareamento
+
+![Quadro de Pareamentos Sprint 3](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/duplasS3.png)

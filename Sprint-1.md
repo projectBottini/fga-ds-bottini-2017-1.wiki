@@ -11,3 +11,7 @@
 <p align = "justify"> O quadro de conhecimentos da <i>Sprint</i> 1 pode ser visto logo abaixo : </p> 
 
 ![Quadro de Conhecimentos Sprint 1](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/sprint1.png)
+
+## Pareamento
+
+![Quadro de Pareamentos Sprint 1](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/duplasS1.png)
