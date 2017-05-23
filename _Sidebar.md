@@ -17,7 +17,6 @@
 
 * [[Protótipo de Baixa Fidelidade]]
 * [[Protótipo de Alta Fidelidade]]
-* [[Guia de Estilo]]
 
 ### Quadros
 * [Zenhub](https://github.com/projectBottini/fga-ds-bottini-2017-1#boards?repos=86462938)
