@@ -7,6 +7,7 @@
 10/04/2017 | 0.3      | Descrição do Projeto e definição de escopo | Luiz Guilherme
 11/04/2017 | 0.4      | Requisitos | Cauê Mateus
 19/05/2017 | 0.5      | Adaptação da mudança de escopo | Cauê Mateus
+22/05/2017 | 0.6      | Melhora e correção do texto | Cauê Mateus
 
 # Sumário
 [1. Introdução](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Documento-de-Vis%C3%A3o/#1-introdu%C3%A7%C3%A3o)
@@ -53,12 +54,9 @@ Project Bottini é uma aplicação criada e idealizada na Universidade de Brasí
 
 A criação do Project Bottini,  não concorre em um mesmo mercado que outros sites de vendas de chatbots, pois o mesmo não tenta rivalizar com grandes e-Commerces, mas sim auxiliar o micro empresário e seus clientes. Inicialmente, a aplicação será disponibilizada apenas em Português Brasileiro, com distruibuição livre e internacional.
 
-O documento está organizado de acordo com a metodologia RUP, o Rational Unified Process, definindo o problema a ser resolvido, os requisitos do software, o momento do mercado no qual o projeto se encaixa, a utilização da aplicação desejada e os usuários, levantamentos sobre metodologia de desenvolvimento do software e os processos utilizados.
-
 ## 1.4 Definições e abreviações
 Abreviações:
 * SAFe: Scale Agile Framework;
-* RUP: Rational UnifiedProcess;
 * PO: Product Owner;
 * SM: Scrum Master;
 * DT: Development Team;
@@ -88,7 +86,7 @@ Os envolvidos fundamentais são consumidores de todos os tipos, que desejam real
 Os maiores usuários do projeto são os comerciantes que realizam vendas diretamente ao público, e buscam automatizar o processo de vendas para poupar tempo e recursos humanos. Além disso, estudantes de tecnologia da informação, que desejam aumentar seus conhecimentos no ramo de inteligencia artificial, mesmo que de forma superficial e introdutória, porém entendendo a necessidade do mercado atual.
 
 ## 3.4 Ambiente do Usuário  
-O ambiente utilizado será o Facebook Messenger, mensageiro do Facebook para Computadores e dispositivos móveis. Para desenvolvedores, é requerido uma instalação do NodeJS e da API, API.AI, um sistema operacional compatível para testes e um editor de texto para JavaScript.       
+O ambiente utilizado será o ambiente web para Computadores e dispositivos móveis. Para desenvolvedores, é requerido uma instalação do framework Meteor, um sistema operacional compatível para testes e um editor de texto para JavaScript.       
      
 ## 3.5 Perfis dos Usuários
 | Representantes | Descrição | Tipo | Responsabilidades | Envolvimento |
@@ -111,7 +109,7 @@ Neste projeto a abordagem escolhida para o desenvolvimento foi a metodologia ág
 O projeto desta disciplina de tema aberto e que possui um prazo pequeno entre seus pontos de controle, a metodologia ágil é a mais adequada, pois esta preza que os artefatos propostos devam ser entregues em um tempo pequeno para que o cliente veja a evolução do projeto. Como este projeto não possui um cliente real, podemos escolher um membro do grupo que será o cliente e ele terá os papeis de cliente na metodologia ágil.
 
 ## 4.3 Processo
-A metodologia ágil está incluída no Framework SAFe, que possui como um dos seus principais conceitos o de o menos documentação possível. Esse framework é baseado no modelo tradicional de projetos, o RUP, mas com a ideia de uma equipe quase que auto gerenciável e entregar somente o que agrega valor real para o cliente, pois na maioria dos casos o cliente não deseja receber a quantidade de documentos que é exigida no processo tradicional.
+A metodologia ágil está incluída no Framework SAFe, que possui como um dos seus principais conceitos o de o menos documentação possível.
 
 Como a ideia no ágil é mostrar os artefatos de em um tempo menor, as entregas possuem um tempo inferior ao do processo tradicional.
  
