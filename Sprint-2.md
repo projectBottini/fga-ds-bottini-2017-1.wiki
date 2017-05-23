@@ -12,4 +12,4 @@
 
 ## Pareamento
 
-![Quadro de Pareamentos Sprint 2](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/duplasS2.png)
+![Quadro de Pareamentos Sprint 2](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/duplasS2.PNG)

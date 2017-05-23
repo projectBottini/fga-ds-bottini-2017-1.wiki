@@ -25,4 +25,4 @@
 
 ## Pareamento
 
-![Quadro de Pareamentos Sprint 4](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/duplasS4.png)
+![Quadro de Pareamentos Sprint 4](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/duplasS4.PNG)
