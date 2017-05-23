@@ -4,7 +4,7 @@
 
  ## Backlog
 
-* <p align = "justify"> De acordo com o nosso <a href="https://drive.google.com/file/d/0B3HO5D6-bQA7ZU9QM0ZzN1U4U2c/view">Cronograma</a>, para esta <i>Sprint</i> 2 foram planejados a <a href="https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Guia-de-Estilo">Folha de Estilo</a> e começarem a serem escritas as estórias de usuários, que podem ser encontradas no <a href="https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Backlog-do-Produto">Backlog do Produto</a></p>
+* <p align = "justify"> De acordo com o nosso <a href="https://drive.google.com/file/d/0B3HO5D6-bQA7ZU9QM0ZzN1U4U2c/view">Cronograma</a>, para esta <i>Sprint</i> 2 foram começadas a serem escritas as estórias de usuários, que podem ser encontradas no <a href="https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Backlog-do-Produto">Backlog do Produto</a></p>
 
 <p align = "justify"> O quadro de conhecimentos da <i>Sprint</i> 2 pode ser visto logo abaixo : </p> 
 
