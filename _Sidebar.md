@@ -9,10 +9,11 @@
 * [Cronograma](https://drive.google.com/file/d/0B3HO5D6-bQA7ZU9QM0ZzN1U4U2c/view?usp=sharing)
 * [[Backlog do Produto]]
 * [[Custos de Projeto]]
-
-### Desenvolvimento de Software
 * [Business Model Canvas](https://github.com/projectBottini/fga-ds-bottini-2017-1/wiki/Business-Model-Canvas)
 * [[Documento de Visão]]
+
+### Desenvolvimento de Software
+
 * [[Estrutura Analítica do Projeto]]
 * [[Protótipo de Baixa Fidelidade]]
 * [[Protótipo de Alta Fidelidade]]
