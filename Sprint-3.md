@@ -16,7 +16,7 @@
 
 **ID** | **Critérios de Aceitação**
 ------------|------------
-**US01** | <ul><li>O usuário tem que possuir a opção de se cadastrar no site.</li><li>O usuário deve ter acesso a todas as suas informações cadastradas..</li><li>O usuário deve poder editar todos os seus dados.</li></ul>
+**US01** | <ul><li>O usuário tem que possuir a opção de se cadastrar no site.</li><li>O usuário deve ter acesso a todas as suas informações cadastradas.</li><li>O usuário deve poder editar todos os seus dados.</li></ul>
 **US02** | <ul><li>O usuário deve ter a opção de fazer login no sistema.</li><li>O login do usuário deve ser a partir do email e senha escolhidos no momento do cadastrado do usuário.</li></ul>
 
 <p align = "justify"> O quadro de conhecimentos da <i>Sprint</i> 3 pode ser visto logo abaixo : </p> 
