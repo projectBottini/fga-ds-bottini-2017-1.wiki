@@ -9,8 +9,8 @@
 
 | **ID** | **História** | **Pontuação** | **Responsáveis** |
 | ------ | ------------ | ------------- | ---------------- |
-| US03   | Eu como usuário desejo poder criar,editar e excluir um bot para aumentar a personalização sobre o mesmo. | 13 |  |
-| US04   | Eu como usuário desejo ter uma lista dos bots já cadastrados, separados por categorias. | 8 |   |
+| US03   | Eu como usuário desejo poder criar,editar e excluir um bot para aumentar a personalização sobre o mesmo. | 13 | Luis e Matheus |
+| US04   | Eu como usuário desejo ter uma lista dos bots já cadastrados, separados por categorias. | 8 | Victor e Cauê  |
 
 ### Critérios de Aceitação das Histórias de Usuário
 
@@ -22,6 +22,12 @@
 <p align = "justify"> O quadro de conhecimentos da <i>Sprint</i> 4 pode ser visto logo abaixo : </p> 
 
 ![Quadro de Conhecimentos Sprint 4](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/sprint4.png)
+
+## Papéis
+
+<p align = "justify"> Como para esta disciplina e até mesmo pelo o escopo do projeto, não foi necessário que todos os membros tivessem papéis de desenvolvedores, então os papéis escolhidos neste projeto foram: Scrum Master,PO e desenvolvedores.</p>
+
+<p align = "justify"> Nesta <i>Sprint</i> de desenvolvimento foi decidido que o <b>Felipe</b> seria o Scrum Master e o <b>Victor Hugo</b> o PO, contudo o Victor também quis ser desenvolvedor. O pareamento pode ser visto logo abaixo. </p>
 
 ## Pareamento
 

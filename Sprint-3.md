@@ -9,8 +9,8 @@
 
 | **ID** | **História** | **Pontuação** | **Responsáveis** |
 | ------ | ------------ | ------------- | ---------------- |
-| US01   | Eu como usuário desejo poder cadastrar e editar meus dados no site para que seja possível administrar meus dados. | 8 |  |
-| US02   | Eu como usuário desejo poder realizar um login para que consiga utilizar o site com suas funcionalidades. | 5 |   |
+| US01   | Eu como usuário desejo poder cadastrar e editar meus dados no site para que seja possível administrar meus dados. | 8 | Luis e Felipe |
+| US02   | Eu como usuário desejo poder realizar um login para que consiga utilizar o site com suas funcionalidades. | 5 | Cauê e Victor |
 
 ### Critérios de Aceitação das Histórias de Usuário
 
@@ -22,6 +22,12 @@
 <p align = "justify"> O quadro de conhecimentos da <i>Sprint</i> 3 pode ser visto logo abaixo : </p> 
 
 ![Quadro de Conhecimentos Sprint 3](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/sprint3.png)
+
+## Papéis
+
+<p align = "justify"> Como para esta disciplina e até mesmo pelo o escopo do projeto, não foi necessário que todos os membros tivessem papéis de desenvolvedores, então os papéis escolhidos neste projeto foram: Scrum Master,PO e desenvolvedores.</p>
+
+<p align = "justify"> Nessa primeira <i>Sprint</i> de desenvolvimento foi decidido que o <b>Matheus Figueiredo</b> seria o Scrum Master e o <b>Victor Hugo</b> o PO, contudo o Victor também quis ser desenvolvedor. O pareamento pode ser visto logo abaixo. </p>
 
 ## Pareamento
 
