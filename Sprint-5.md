@@ -19,10 +19,6 @@
 **US03** | <ul><li>O usuário tem que poder criar um bot.</li><li>O usuário deve possuir a opção de editar e excluir o bot selecionado.</li><li>Todos os bots registrados pelo usuário (exceto os que forem excluidos), devem aparecer no perfil do usuário.</li><li>Os bots devem possuir uma categoria.</li></ul>
 **US04** | <ul><li>O usuário deve poder ver todos os bots cadastrados no sistema.</li><li>Todos os bots poderão ser separados por categorias.</li></ul>
 
-<p align = "justify"> O quadro de conhecimentos da <i>Sprint</i> 5 pode ser visto logo abaixo : </p> 
-
-![Quadro de Conhecimentos Sprint 4](https://raw.githubusercontent.com/wiki/projectBottini/fga-ds-bottini-2017-1/images/sprint4.png)
-
 ## Papéis
 
 <p align = "justify"> Como para esta disciplina e até mesmo pelo o escopo do projeto, não foi necessário que todos os membros tivessem papéis de desenvolvedores, então os papéis escolhidos neste projeto foram: Scrum Master,PO e desenvolvedores.</p>
